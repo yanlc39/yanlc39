@@ -15,9 +15,9 @@
 
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C165%20hrs%2023%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C178%20hrs%2025%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C114%20hrs%208%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C128%20hrs%2011%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
@@ -27,45 +27,45 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Markdown                 23 hrs 12 mins      ███████░░░░░░░░░░░░░░░░░░   29.28 % 
-Other                    17 hrs 20 mins      █████░░░░░░░░░░░░░░░░░░░░   21.87 % 
-TypeScript               8 hrs 10 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.31 % 
-JavaScript               7 hrs               ██░░░░░░░░░░░░░░░░░░░░░░░   08.83 % 
-Notifications            6 hrs 38 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.38 % 
+Markdown                 21 hrs 7 mins       ███████░░░░░░░░░░░░░░░░░░   28.85 % 
+Other                    17 hrs 45 mins      ██████░░░░░░░░░░░░░░░░░░░   24.26 % 
+TypeScript               8 hrs 8 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.13 % 
+Notifications            6 hrs 55 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.46 % 
+JavaScript               5 hrs 39 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.73 % 
 
 🔥 Editors: 
-Claude Code              45 hrs 31 mins      ██████████████░░░░░░░░░░░   57.41 % 
-Codex Exec               15 hrs 58 mins      █████░░░░░░░░░░░░░░░░░░░░   20.15 % 
-Chrome                   10 hrs 17 mins      ███░░░░░░░░░░░░░░░░░░░░░░   12.98 % 
-Codex Vscode             6 hrs 18 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.95 % 
-Antigravity CLI          1 hr 11 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.50 % 
+Claude Code              43 hrs 6 mins       ███████████████░░░░░░░░░░   58.88 % 
+Codex Exec               13 hrs 10 mins      ████░░░░░░░░░░░░░░░░░░░░░   18.00 % 
+Chrome                   7 hrs 58 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.89 % 
+Codex Vscode             7 hrs 55 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.82 % 
+Antigravity CLI          1 hr 2 mins         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.42 % 
 
 💻 Operating System: 
-Mac                      79 hrs 17 mins      █████████████████████████   100.00 % 
+Mac                      73 hrs 13 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 73 hrs 18 mins (92.45%)
+⏱ AI Coding Time: 68 hrs 26 mins (93.46%)
 
-✍️ 47,198 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 42,896 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 176,865,691 Input Tokens, 18,152,068 Output Tokens
+🔤 168,390,887 Input Tokens, 15,920,226 Output Tokens
 
-💵 $2432.36 Estimated AI Cost This Week
+💵 $2275.89 Estimated AI Cost This Week
 
-🧠 251 AI Sessions, 1253 AI Prompts
+🧠 218 AI Sessions, 1172 AI Prompts
 
-Opus                     34,709 lines        ██████████████████░░░░░░░   71.33 % 
-Fable                    6,490 lines         ███░░░░░░░░░░░░░░░░░░░░░░   13.34 % 
-GPT                      4,077 lines         ██░░░░░░░░░░░░░░░░░░░░░░░   08.38 % 
-DeepSeek                 2,622 lines         █░░░░░░░░░░░░░░░░░░░░░░░░   05.39 % 
-Sonnet                   765 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   01.57 % 
+Opus                     30,948 lines        █████████████████░░░░░░░░   69.40 % 
+Fable                    6,438 lines         ████░░░░░░░░░░░░░░░░░░░░░   14.44 % 
+GPT                      3,823 lines         ██░░░░░░░░░░░░░░░░░░░░░░░   08.57 % 
+DeepSeek                 2,622 lines         █░░░░░░░░░░░░░░░░░░░░░░░░   05.88 % 
+Sonnet                   765 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   01.72 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📄 Detailed Prompter — average 1,043 characters per prompt
+📄 Detailed Prompter — average 914 characters per prompt
 🔁 Iterative Prompter — average 5 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
@@ -83,5 +83,5 @@ C                        1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 04/12/2026 00:48:43 UTC
+ Last Updated on 05/12/2026 07:16:00 UTC
 <!--END_SECTION:waka-->
