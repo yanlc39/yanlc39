@@ -15,9 +15,9 @@
 
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C232%20hrs%2028%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C232%20hrs%2036%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C202%20hrs%209%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C204%20hrs%2038%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -27,46 +27,46 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    7 hrs 36 mins       ██████████████░░░░░░░░░░░   56.20 % 
-Fork                     5 hrs 7 mins        █████████░░░░░░░░░░░░░░░░   37.85 % 
-Markdown                 35 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.33 % 
-Text                     7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.89 % 
-JavaScript               5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.64 % 
+Other                    7 hrs 12 mins       █████████████░░░░░░░░░░░░   51.93 % 
+Fork                     5 hrs 45 mins       ██████████░░░░░░░░░░░░░░░   41.50 % 
+Markdown                 26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.21 % 
+Notifications            15 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.87 % 
+Text                     7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.86 % 
 
 🔥 Editors: 
-Antigravity CLI          5 hrs 46 mins       ███████████░░░░░░░░░░░░░░   42.64 % 
-Chrome                   5 hrs 36 mins       ██████████░░░░░░░░░░░░░░░   41.36 % 
-Claude Code              49 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.03 % 
-Codex Vscode             42 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.22 % 
-Codex CLI                34 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.22 % 
+Chrome                   6 hrs 30 mins       ████████████░░░░░░░░░░░░░   46.79 % 
+Antigravity CLI          5 hrs 55 mins       ███████████░░░░░░░░░░░░░░   42.63 % 
+Codex Vscode             42 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.09 % 
+Claude Code              39 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.71 % 
+Codex CLI                6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.78 % 
 
 💻 Operating System: 
-Mac                      12 hrs 2 mins       ██████████████████████░░░   88.87 % 
-WSL                      1 hr 30 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.13 % 
+Mac                      13 hrs 4 mins       ████████████████████████░   94.17 % 
+WSL                      48 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.83 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 9 hrs 24 mins (69.48%)
+⏱ AI Coding Time: 9 hrs 2 mins (65.1%)
 
-✍️ 3,397 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 694 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 21,192,915 Input Tokens, 953,721 Output Tokens
+🔤 16,605,097 Input Tokens, 722,147 Output Tokens
 
-💵 $306.08 Estimated AI Cost This Week
+💵 $228.82 Estimated AI Cost This Week
 
-🧠 38 AI Sessions, 125 AI Prompts
+🧠 33 AI Sessions, 113 AI Prompts
 
-Fable                    2,703 lines         ████████████████████░░░░░   79.57 % 
-Opus                     694 lines           █████░░░░░░░░░░░░░░░░░░░░   20.43 % 
+Opus                     694 lines           █████████████████████████   100.00 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Fable                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Qwen                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📝 Concise Prompter — average 381 characters per prompt
+📝 Concise Prompter — average 245 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
@@ -84,5 +84,5 @@ C                        1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 23/12/2026 05:42:30 UTC
+ Last Updated on 24/12/2026 05:45:31 UTC
 <!--END_SECTION:waka-->
