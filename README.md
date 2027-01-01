@@ -15,9 +15,9 @@
 
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C236%20hrs%2011%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C238%20hrs%2026%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C217%20hrs%203%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C221%20hrs%2015%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-2-blue?style=flat)
 
@@ -27,39 +27,38 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    10 hrs 14 mins      █████████████████░░░░░░░░   67.43 % 
-Fork                     4 hrs 56 mins       ████████░░░░░░░░░░░░░░░░░   32.57 % 
+Other                    7 hrs 51 mins       ███████████████░░░░░░░░░░   60.27 % 
+Fork                     5 hrs 11 mins       ██████████░░░░░░░░░░░░░░░   39.73 % 
 
 🔥 Editors: 
-Antigravity CLI          9 hrs 5 mins        ███████████████░░░░░░░░░░   59.89 % 
-Chrome                   5 hrs 46 mins       ██████████░░░░░░░░░░░░░░░   38.02 % 
-Codex Vscode             19 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.09 % 
+Antigravity CLI          6 hrs 57 mins       █████████████░░░░░░░░░░░░   53.33 % 
+Chrome                   5 hrs 46 mins       ███████████░░░░░░░░░░░░░░   44.24 % 
+Codex Vscode             19 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.43 % 
 
 💻 Operating System: 
-Mac                      15 hrs 10 mins      █████████████████████████   100.00 % 
+Mac                      13 hrs 2 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 14 hrs 11 mins (93.47%)
+⏱ AI Coding Time: 11 hrs 32 mins (88.39%)
 
 ✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
-🔤 1,574,788 Input Tokens, 130,285 Output Tokens
+🔤 3,849,061 Input Tokens, 220,786 Output Tokens
 
-💵 $9.95 Estimated AI Cost This Week
+💵 $21.28 Estimated AI Cost This Week
 
-🧠 54 AI Sessions, 148 AI Prompts
+🧠 47 AI Sessions, 130 AI Prompts
 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Antigravity-Cli          0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📝 Concise Prompter — average 48 characters per prompt
+📝 Concise Prompter — average 47 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
 🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
@@ -77,5 +76,5 @@ C                        1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 31/12/2026 05:55:12 UTC
+ Last Updated on 01/01/2027 06:21:16 UTC
 <!--END_SECTION:waka-->
